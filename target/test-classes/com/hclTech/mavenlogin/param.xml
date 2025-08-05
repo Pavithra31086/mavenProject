@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="methods" name="Suite">
+  <test  name="Test">
+  <parameter name="username" value="standard_user"/>
+  <parameter name="password" value="secret_sauce"/>
+    <classes>
+      <class name="com.hclTech.mavenlogin.testngParameters"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

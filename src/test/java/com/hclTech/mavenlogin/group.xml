@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="false" name="Suite">
+  <suite-files>
+  <suite-file path="parallelClass.xml"/>
+  <suite-file path="param.xml"/>
+  <suite-file path="test.xml"/>
+  
+  </suite-files>
+</suite> <!-- Suite -->
